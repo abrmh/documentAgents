@@ -1,0 +1,7 @@
+# One name per line. Lines starting with # are ignored.
+Jean Dupont
+Maria Garcia
+Sophie Bernard
+Ahmed Khelifi
+Thomas Weber
+Olivia Brown
