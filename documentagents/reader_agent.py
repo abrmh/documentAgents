@@ -10,9 +10,12 @@ from pathlib import Path
 from pypdf import PdfReader
 
 
-def read_pdf(path: Path) -> list[str]:
-    """Return the text of each page of a PDF (one string per page)."""
-    reader = PdfReader(str(path))
+def read_pdf(source) -> list[str]:
+    """Return the text of each page of a PDF (one string per page).
+
+    `source` can be a file path or a file-like object (e.g. an uploaded file).
+    """
+    reader = PdfReader(str(source) if isinstance(source, Path) else source)
     return [(page.extract_text() or "") for page in reader.pages]
 
 

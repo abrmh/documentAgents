@@ -17,6 +17,16 @@ pip install -r requirements.txt
 
 ## Usage
 
+### Web interface (easiest)
+
+```
+streamlit run app.py
+```
+
+A page opens in your browser: upload PDFs (or give a folder path), type the names, click **Run check**. Results show in tabs (summary, occurrences with filters, files) and can be downloaded as CSV.
+
+### Command line
+
 Search a list of names (edit `names.txt`, one name per line):
 
 ```
